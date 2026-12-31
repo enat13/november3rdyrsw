@@ -8,6 +8,7 @@
 
   <!-- Abebe: Addition -->
   <button onclick="add()">Add (+)</button>
+<button onclick="multiply()">Multiply (*)</button>
 
   <!-- Feben: Subtraction -->
   <button onclick="subtract()">Subtract (-)</button>
@@ -21,6 +22,11 @@
       let b = Number(document.getElementById("num2").value);
       document.getElementById("res").innerText = a + b;
     }
+function multiply() {
+  let a = Number(document.getElementById("num1").value);
+  let b = Number(document.getElementById("num2").value);
+  document.getElementById("res").innerText = a * b;
+}
 
     // TEAM FUNCTIONS PLACEHOLDER
 
